@@ -4,6 +4,7 @@ import { motion } from 'framer-motion'
 import Image from 'next/image'
 
 const SPOTIFY_EMBED_URL = 'https://open.spotify.com/embed/album/31QiKUfH4T9ILKTEDw5EUA?utm_source=generator&theme=0'
+const BASE_PATH = '/Casiqueno'
 
 export default function Release() {
   return (
@@ -37,7 +38,7 @@ export default function Release() {
           >
             <div className="relative aspect-square rounded-2xl overflow-hidden card-glow">
               <Image
-                src="/Cover-Mentolado.png"
+                src={`${BASE_PATH}/Cover-Mentolado.png`}
                 alt="Ojalá Menta - Single Cover"
                 fill
                 className="object-cover transition-transform duration-700 group-hover:scale-105"

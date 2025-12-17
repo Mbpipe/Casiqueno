@@ -4,6 +4,7 @@ import { motion } from 'framer-motion'
 import Image from 'next/image'
 
 const SPOTIFY_URL = 'https://open.spotify.com/album/31QiKUfH4T9ILKTEDw5EUA?si=Zu9S118eSwWeahmXKefgSA'
+const BASE_PATH = '/Casiqueno'
 
 export default function Hero() {
   const scrollToContact = () => {
@@ -52,7 +53,7 @@ export default function Hero() {
           className="mb-8"
         >
           <Image
-            src="/logo.png"
+            src={`${BASE_PATH}/logo.png`}
             alt="Casiqueno Logo"
             width={320}
             height={320}
