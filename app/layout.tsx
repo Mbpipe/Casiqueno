@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://aygralys.github.io/Labs/Casiqueno'),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_BASE_URL || 'https://mbpipe.github.io/Casiqueno'),
   title: 'Casiqueno | Disco Funk & Acid Jazz',
   description: 'Disco funk y acid jazz para bailar sin pensar. Escucha nuestro nuevo single Ojalá Menta.',
   keywords: ['Casiqueno', 'disco funk', 'acid jazz', 'música latina', 'Ojalá Menta'],
